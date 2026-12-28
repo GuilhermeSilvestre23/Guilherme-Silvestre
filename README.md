@@ -20,6 +20,6 @@ Uma página só, em HTML, CSS e JavaScript, sem bibliotecas. O fundo é uma escu
 
 ## Contato
 
-lgsilvestre23@gmail.com
-https://www.linkedin.com/in/guilhermsilvestre/
-https://www.instagram.com/guilhermsilvestre/
+Gmail: lgsilvestre23@gmail.com
+In: https://www.linkedin.com/in/guilhermsilvestre/
+Instagram: https://www.instagram.com/guilhermsilvestre/
